@@ -1,0 +1,112 @@
+{
+  "unit": "supply kits",
+  "depots": [
+    {
+      "id": "north",
+      "name": "North depot",
+      "supply": 210
+    },
+    {
+      "id": "south",
+      "name": "South depot",
+      "supply": 160
+    },
+    {
+      "id": "mobile",
+      "name": "Mobile stock",
+      "supply": 90
+    }
+  ],
+  "centers": [
+    {
+      "id": "ridge",
+      "name": "Ridge center",
+      "demand": 170,
+      "priority": 1
+    },
+    {
+      "id": "river",
+      "name": "River center",
+      "demand": 150,
+      "priority": 1
+    },
+    {
+      "id": "school",
+      "name": "School center",
+      "demand": 120,
+      "priority": 2
+    },
+    {
+      "id": "hall",
+      "name": "Town hall",
+      "demand": 100,
+      "priority": 3
+    }
+  ],
+  "links": [
+    {
+      "id": "nr",
+      "from": "north",
+      "to": "ridge",
+      "capacity": 180,
+      "distanceKm": 12,
+      "blocked": false
+    },
+    {
+      "id": "nv",
+      "from": "north",
+      "to": "river",
+      "capacity": 100,
+      "distanceKm": 24,
+      "blocked": false
+    },
+    {
+      "id": "ns",
+      "from": "north",
+      "to": "school",
+      "capacity": 100,
+      "distanceKm": 18,
+      "blocked": false
+    },
+    {
+      "id": "sv",
+      "from": "south",
+      "to": "river",
+      "capacity": 140,
+      "distanceKm": 8,
+      "blocked": false
+    },
+    {
+      "id": "ss",
+      "from": "south",
+      "to": "school",
+      "capacity": 120,
+      "distanceKm": 14,
+      "blocked": false
+    },
+    {
+      "id": "sh",
+      "from": "south",
+      "to": "hall",
+      "capacity": 100,
+      "distanceKm": 10,
+      "blocked": false
+    },
+    {
+      "id": "mr",
+      "from": "mobile",
+      "to": "ridge",
+      "capacity": 80,
+      "distanceKm": 22,
+      "blocked": false
+    },
+    {
+      "id": "mh",
+      "from": "mobile",
+      "to": "hall",
+      "capacity": 90,
+      "distanceKm": 16,
+      "blocked": false
+    }
+  ]
+}

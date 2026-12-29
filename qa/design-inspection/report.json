@@ -1,0 +1,1564 @@
+{
+  "url": "http://localhost:9601",
+  "at": "2026-11-30T17:04:23.327Z",
+  "allow": [
+    "few-pictures"
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "load": "load",
+      "screens": 3,
+      "filled": [
+        0.51,
+        1,
+        1
+      ],
+      "motion": {
+        "elements": 14,
+        "css": 14,
+        "transitions": 0,
+        "scripted": 0,
+        "videos": 0,
+        "playingVideos": 0
+      },
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "page": {
+          "height": 2148,
+          "screens": 2.4,
+          "words": 271,
+          "img": 0,
+          "video": 0,
+          "canvas": 0,
+          "svg": 2,
+          "sections": 3,
+          "horizontalOverflow": 0,
+          "overflowCulprits": [],
+          "uiFragments": 1,
+          "uiAbuse": false,
+          "realPictures": 0,
+          "videoCount": 0,
+          "uiPictures": 1,
+          "pictureSamples": [],
+          "blendText": 0,
+          "sideScrollers": 0,
+          "brokenImages": [],
+          "emoji": [],
+          "videosNoPoster": 0
+        },
+        "hero": {
+          "text": "Stock is finite. So are the routes.",
+          "words": 7,
+          "chars": 35,
+          "lines": 2,
+          "size": 69.1,
+          "vw": 4.8,
+          "font": "Libre Franklin",
+          "weight": 700,
+          "tracking": -0.04,
+          "leading": 1.06,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.41,
+          "top": 852,
+          "tag": "h2",
+          "kind": "heading"
+        },
+        "h1": {
+          "text": "EVERY KIT. A CLEAR ROUTE.",
+          "words": 5,
+          "lines": 2,
+          "size": 61.9,
+          "font": "Libre Franklin"
+        },
+        "headings": [
+          {
+            "text": "EVERY KIT. A CLEAR ROUTE.",
+            "words": 5,
+            "chars": 25,
+            "lines": 2,
+            "size": 61.9,
+            "vw": 4.3,
+            "font": "Libre Franklin",
+            "weight": 700,
+            "tracking": -0.045,
+            "leading": 1.02,
+            "upper": true,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.37,
+            "top": 254,
+            "tag": "h1",
+            "kind": "heading"
+          },
+          {
+            "text": "Stock is finite. So are the routes.",
+            "words": 7,
+            "chars": 35,
+            "lines": 2,
+            "size": 69.1,
+            "vw": 4.8,
+            "font": "Libre Franklin",
+            "weight": 700,
+            "tracking": -0.04,
+            "leading": 1.06,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.41,
+            "top": 852,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Make every route count.",
+            "words": 4,
+            "chars": 23,
+            "lines": 2,
+            "size": 69.1,
+            "vw": 4.8,
+            "font": "Libre Franklin",
+            "weight": 700,
+            "tracking": -0.04,
+            "leading": 1.06,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.41,
+            "top": 1639,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "AidWeave",
+            "words": 1,
+            "chars": 8,
+            "lines": 1,
+            "size": 129.6,
+            "vw": 9,
+            "font": "Libre Franklin",
+            "weight": 700,
+            "tracking": -0.06,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.68,
+            "top": 1932,
+            "tag": "strong",
+            "kind": "heading"
+          }
+        ],
+        "headingSummary": {
+          "count": 4,
+          "maxLines": 2,
+          "over2Lines": 0,
+          "statements": 0,
+          "centered": 0,
+          "medianWords": 4,
+          "mixedFontHeadings": 0
+        },
+        "type": {
+          "families": [
+            {
+              "family": "Source Serif 4",
+              "share": 0.93,
+              "mono": false
+            },
+            {
+              "family": "Libre Franklin",
+              "share": 0.07,
+              "mono": false
+            }
+          ],
+          "familyCount": 2,
+          "sizes": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            23,
+            24,
+            62,
+            69,
+            130
+          ],
+          "sizeCount": 12,
+          "notLoaded": [],
+          "body": {
+            "font": "Source Serif 4",
+            "size": 17,
+            "leading": 1.55,
+            "weight": 400,
+            "tracking": 0,
+            "contrast": 14.8
+          },
+          "measureChars": 42,
+          "max": {
+            "size": 129.6,
+            "vw": 9,
+            "font": "Libre Franklin",
+            "text": "AidWeave"
+          },
+          "monoShare": 0,
+          "monoProseShare": 0,
+          "monoFamilies": [],
+          "monoSamples": [],
+          "microLabels": 0,
+          "microLabelShare": 0,
+          "microSamples": [],
+          "upperShare": 0.02,
+          "centerShare": 0.09,
+          "smallText": 0
+        },
+        "eyebrows": [],
+        "numbered": [],
+        "color": {
+          "bodyBg": "#f1f4f0",
+          "bodyBgHsl": {
+            "h": 105,
+            "s": 0.15,
+            "l": 0.95
+          },
+          "dark": false,
+          "sectionBgs": [
+            {
+              "color": "#ffffff",
+              "top": 782,
+              "hsl": {
+                "h": 0,
+                "s": 0,
+                "l": 1
+              }
+            },
+            {
+              "color": "#dce8df",
+              "top": 1569,
+              "hsl": {
+                "h": 135,
+                "s": 0.21,
+                "l": 0.89
+              }
+            }
+          ],
+          "textColors": [
+            {
+              "color": "#182b28",
+              "share": 0.8
+            },
+            {
+              "color": "#e5eee9",
+              "share": 0.07
+            },
+            {
+              "color": "#ffffff",
+              "share": 0.05
+            },
+            {
+              "color": "#166a61",
+              "share": 0.05
+            },
+            {
+              "color": "#52645e",
+              "share": 0.03
+            }
+          ],
+          "button": {
+            "bg": "#182b28",
+            "hsl": {
+              "h": 171,
+              "s": 0.28,
+              "l": 0.13
+            },
+            "fg": "#ffffff"
+          },
+          "lowContrast": []
+        },
+        "buttons": {
+          "count": 4,
+          "inHero": 3,
+          "radius": 2,
+          "height": 44,
+          "withShadow": 0,
+          "withGradient": 0,
+          "mono": 0,
+          "upper": 0,
+          "heroLabels": [
+            "Skip to content",
+            "Explore a supply exercise \u2197",
+            "Block North \u2192 Ridge"
+          ]
+        },
+        "surfaces": {
+          "shadowStatic": 0,
+          "shadowOverlay": 0,
+          "shadowSamples": [],
+          "gradients": 0,
+          "scrims": 0,
+          "gradientSamples": [],
+          "gradientText": 0,
+          "hairlines": 0,
+          "hairlineSamples": [],
+          "outlinedBoxes": 0,
+          "dashed": 0,
+          "blurred": 0,
+          "roundedBoxes": 0,
+          "boxRadius": 0,
+          "squareMedia": 0,
+          "roundedMedia": 0,
+          "mediaRadius": 0,
+          "textShadow": 0,
+          "cardRows": []
+        },
+        "heroMedia": [
+          {
+            "type": "svg",
+            "ratio": 0.19
+          }
+        ],
+        "nav": {
+          "links": 1,
+          "fixed": false,
+          "height": 82,
+          "floatingPill": false,
+          "blur": false
+        },
+        "fontsLoaded": [
+          "source serif 4",
+          "libre franklin"
+        ]
+      },
+      "layout": {
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "pageH": 2148,
+        "margins": {
+          "left": 60,
+          "right": 60
+        },
+        "sections": [
+          {
+            "sel": "section.atlas-hero",
+            "tag": "section",
+            "top": 82,
+            "height": 700,
+            "words": 53,
+            "media": 1,
+            "middle": 109,
+            "heading": {
+              "text": "Every kit.",
+              "size": 62,
+              "tag": "h1"
+            },
+            "left": 60,
+            "right": 72,
+            "textLeft": 60,
+            "textRight": 80,
+            "fullBleed": false,
+            "footer": false,
+            "hero": true,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "section#method.allocation-method",
+            "tag": "section",
+            "top": 782,
+            "height": 787,
+            "words": 104,
+            "media": 0,
+            "middle": 190,
+            "heading": {
+              "text": "Stock is finite.",
+              "size": 69,
+              "tag": "h2"
+            },
+            "left": 60,
+            "right": 286,
+            "textLeft": 60,
+            "textRight": 286,
+            "fullBleed": false,
+            "footer": false,
+            "hero": false,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "section.exercise-close",
+            "tag": "section",
+            "top": 1569,
+            "height": 322,
+            "words": 28,
+            "media": 0,
+            "middle": 356,
+            "heading": {
+              "text": "Make every",
+              "size": 69,
+              "tag": "h2"
+            },
+            "left": 60,
+            "right": 312,
+            "textLeft": 60,
+            "textRight": 312,
+            "fullBleed": false,
+            "footer": false,
+            "hero": false,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "footer.public-footer",
+            "tag": "footer",
+            "top": 1890,
+            "height": 258,
+            "words": 17,
+            "media": 0,
+            "middle": 434,
+            "heading": {
+              "text": "AidWeave",
+              "size": 130,
+              "tag": "strong"
+            },
+            "left": 60,
+            "right": 60,
+            "textLeft": 60,
+            "textRight": 60,
+            "fullBleed": false,
+            "footer": true,
+            "hero": false,
+            "continues": false,
+            "pinned": false
+          }
+        ],
+        "gaps": [],
+        "h1s": [
+          {
+            "text": "EVERY KIT. A CLEAR ROUTE.",
+            "size": 62,
+            "top": 254,
+            "firstScreen": true
+          }
+        ],
+        "edgeText": [],
+        "edges": [
+          {
+            "x": 60,
+            "n": 8
+          },
+          {
+            "x": 785,
+            "n": 7
+          }
+        ],
+        "leftBlocks": 15,
+        "bodySize": 17,
+        "stage": false,
+        "explains": true,
+        "slivers": [],
+        "voidShare": 0.2,
+        "voidBox": {
+          "x": 0,
+          "y": 660,
+          "w": 1440,
+          "h": 180
+        }
+      },
+      "app": null,
+      "consoleErrors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "load": "load",
+      "screens": 3,
+      "filled": [
+        0.6,
+        0.93,
+        1
+      ],
+      "motion": {
+        "elements": 14,
+        "css": 14,
+        "transitions": 0,
+        "scripted": 0,
+        "videos": 0,
+        "playingVideos": 0
+      },
+      "metrics": {
+        "viewport": {
+          "w": 768,
+          "h": 1024
+        },
+        "page": {
+          "height": 2495,
+          "screens": 2.4,
+          "words": 269,
+          "img": 0,
+          "video": 0,
+          "canvas": 0,
+          "svg": 2,
+          "sections": 3,
+          "horizontalOverflow": 0,
+          "overflowCulprits": [],
+          "uiFragments": 1,
+          "uiAbuse": false,
+          "realPictures": 0,
+          "videoCount": 0,
+          "uiPictures": 1,
+          "pictureSamples": [],
+          "blendText": 0,
+          "sideScrollers": 0,
+          "brokenImages": [],
+          "emoji": [],
+          "videosNoPoster": 0
+        },
+        "hero": {
+          "text": "EVERY KIT. A CLEAR ROUTE.",
+          "words": 5,
+          "chars": 25,
+          "lines": 2,
+          "size": 46,
+          "vw": 6,
+          "font": "Libre Franklin",
+          "weight": 700,
+          "tracking": -0.045,
+          "leading": 1.02,
+          "upper": true,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "center",
+          "widthRatio": 0.92,
+          "top": 144,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        "h1": {
+          "text": "EVERY KIT. A CLEAR ROUTE.",
+          "words": 5,
+          "lines": 2,
+          "size": 46,
+          "font": "Libre Franklin"
+        },
+        "headings": [
+          {
+            "text": "EVERY KIT. A CLEAR ROUTE.",
+            "words": 5,
+            "chars": 25,
+            "lines": 2,
+            "size": 46,
+            "vw": 6,
+            "font": "Libre Franklin",
+            "weight": 700,
+            "tracking": -0.045,
+            "leading": 1.02,
+            "upper": true,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.92,
+            "top": 144,
+            "tag": "h1",
+            "kind": "heading"
+          },
+          {
+            "text": "Stock is finite. So are the routes.",
+            "words": 7,
+            "chars": 35,
+            "lines": 2,
+            "size": 36.9,
+            "vw": 4.8,
+            "font": "Libre Franklin",
+            "weight": 700,
+            "tracking": -0.04,
+            "leading": 1.06,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.41,
+            "top": 1131,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Make every route count.",
+            "words": 4,
+            "chars": 23,
+            "lines": 2,
+            "size": 36.9,
+            "vw": 4.8,
+            "font": "Libre Franklin",
+            "weight": 700,
+            "tracking": -0.04,
+            "leading": 1.06,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.41,
+            "top": 1944,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "AidWeave",
+            "words": 1,
+            "chars": 8,
+            "lines": 1,
+            "size": 69.1,
+            "vw": 9,
+            "font": "Libre Franklin",
+            "weight": 700,
+            "tracking": -0.06,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.92,
+            "top": 2266,
+            "tag": "strong",
+            "kind": "heading"
+          }
+        ],
+        "headingSummary": {
+          "count": 4,
+          "maxLines": 2,
+          "over2Lines": 0,
+          "statements": 0,
+          "centered": 0,
+          "medianWords": 4,
+          "mixedFontHeadings": 0
+        },
+        "type": {
+          "families": [
+            {
+              "family": "Source Serif 4",
+              "share": 0.93,
+              "mono": false
+            },
+            {
+              "family": "Libre Franklin",
+              "share": 0.07,
+              "mono": false
+            }
+          ],
+          "familyCount": 2,
+          "sizes": [
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            22,
+            24,
+            37,
+            46,
+            69
+          ],
+          "sizeCount": 11,
+          "notLoaded": [],
+          "body": {
+            "font": "Source Serif 4",
+            "size": 17,
+            "leading": 1.55,
+            "weight": 400,
+            "tracking": 0,
+            "contrast": 14.8
+          },
+          "measureChars": 35,
+          "max": {
+            "size": 69.1,
+            "vw": 9,
+            "font": "Libre Franklin",
+            "text": "AidWeave"
+          },
+          "monoShare": 0,
+          "monoProseShare": 0,
+          "monoFamilies": [],
+          "monoSamples": [],
+          "microLabels": 0,
+          "microLabelShare": 0,
+          "microSamples": [],
+          "upperShare": 0.02,
+          "centerShare": 0.09,
+          "smallText": 0
+        },
+        "eyebrows": [],
+        "numbered": [],
+        "color": {
+          "bodyBg": "#f1f4f0",
+          "bodyBgHsl": {
+            "h": 105,
+            "s": 0.15,
+            "l": 0.95
+          },
+          "dark": false,
+          "sectionBgs": [
+            {
+              "color": "#dce8df",
+              "top": 510,
+              "hsl": {
+                "h": 135,
+                "s": 0.21,
+                "l": 0.89
+              }
+            },
+            {
+              "color": "#ffffff",
+              "top": 1061,
+              "hsl": {
+                "h": 0,
+                "s": 0,
+                "l": 1
+              }
+            }
+          ],
+          "textColors": [
+            {
+              "color": "#182b28",
+              "share": 0.8
+            },
+            {
+              "color": "#e5eee9",
+              "share": 0.07
+            },
+            {
+              "color": "#ffffff",
+              "share": 0.05
+            },
+            {
+              "color": "#166a61",
+              "share": 0.05
+            },
+            {
+              "color": "#52645e",
+              "share": 0.03
+            }
+          ],
+          "button": {
+            "bg": "#182b28",
+            "hsl": {
+              "h": 171,
+              "s": 0.28,
+              "l": 0.13
+            },
+            "fg": "#ffffff"
+          },
+          "lowContrast": []
+        },
+        "buttons": {
+          "count": 4,
+          "inHero": 3,
+          "radius": 2,
+          "height": 44,
+          "withShadow": 0,
+          "withGradient": 0,
+          "mono": 0,
+          "upper": 0,
+          "heroLabels": [
+            "Skip to content",
+            "Explore a supply exercise \u2197",
+            "Block North \u2192 Ridge"
+          ]
+        },
+        "surfaces": {
+          "shadowStatic": 0,
+          "shadowOverlay": 0,
+          "shadowSamples": [],
+          "gradients": 0,
+          "scrims": 0,
+          "gradientSamples": [],
+          "gradientText": 0,
+          "hairlines": 0,
+          "hairlineSamples": [],
+          "outlinedBoxes": 0,
+          "dashed": 0,
+          "blurred": 0,
+          "roundedBoxes": 0,
+          "boxRadius": 0,
+          "squareMedia": 0,
+          "roundedMedia": 0,
+          "mediaRadius": 0,
+          "textShadow": 0,
+          "cardRows": []
+        },
+        "heroMedia": [
+          {
+            "type": "svg",
+            "ratio": 0.29
+          }
+        ],
+        "nav": {
+          "links": 0,
+          "fixed": false,
+          "height": 82,
+          "floatingPill": false,
+          "blur": false
+        },
+        "fontsLoaded": [
+          "source serif 4",
+          "libre franklin"
+        ]
+      },
+      "layout": {
+        "viewport": {
+          "w": 768,
+          "h": 1024
+        },
+        "pageH": 2495,
+        "margins": {
+          "left": 32,
+          "right": 32
+        },
+        "sections": [
+          {
+            "sel": "section.atlas-hero",
+            "tag": "section",
+            "top": 82,
+            "height": 979,
+            "words": 53,
+            "media": 1,
+            "middle": 0,
+            "heading": {
+              "text": "Every kit.",
+              "size": 46,
+              "tag": "h1"
+            },
+            "left": 32,
+            "right": 44,
+            "textLeft": 32,
+            "textRight": 52,
+            "fullBleed": false,
+            "footer": false,
+            "hero": true,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "section#method.allocation-method",
+            "tag": "section",
+            "top": 1061,
+            "height": 813,
+            "words": 104,
+            "media": 0,
+            "middle": 76,
+            "heading": {
+              "text": "Stock is finite.",
+              "size": 37,
+              "tag": "h2"
+            },
+            "left": 32,
+            "right": 38,
+            "textLeft": 32,
+            "textRight": 38,
+            "fullBleed": false,
+            "footer": false,
+            "hero": false,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "section.exercise-close",
+            "tag": "section",
+            "top": 1874,
+            "height": 349,
+            "words": 28,
+            "media": 0,
+            "middle": 190,
+            "heading": {
+              "text": "Make every",
+              "size": 37,
+              "tag": "h2"
+            },
+            "left": 32,
+            "right": 37,
+            "textLeft": 32,
+            "textRight": 37,
+            "fullBleed": false,
+            "footer": false,
+            "hero": false,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "footer.public-footer",
+            "tag": "footer",
+            "top": 2224,
+            "height": 271,
+            "words": 17,
+            "media": 0,
+            "middle": 221,
+            "heading": {
+              "text": "AidWeave",
+              "size": 69,
+              "tag": "strong"
+            },
+            "left": 32,
+            "right": 32,
+            "textLeft": 32,
+            "textRight": 32,
+            "fullBleed": false,
+            "footer": true,
+            "hero": false,
+            "continues": false,
+            "pinned": false
+          }
+        ],
+        "gaps": [],
+        "h1s": [
+          {
+            "text": "EVERY KIT. A CLEAR ROUTE.",
+            "size": 46,
+            "top": 144,
+            "firstScreen": true
+          }
+        ],
+        "edgeText": [],
+        "edges": [
+          {
+            "x": 32,
+            "n": 8
+          },
+          {
+            "x": 419,
+            "n": 7
+          }
+        ],
+        "leftBlocks": 15,
+        "bodySize": 17,
+        "stage": false,
+        "explains": true,
+        "slivers": [],
+        "voidShare": 0,
+        "voidBox": null
+      },
+      "app": null,
+      "consoleErrors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "load": "load",
+      "screens": 3,
+      "filled": [
+        0.68,
+        0.93,
+        1
+      ],
+      "motion": {
+        "elements": 14,
+        "css": 14,
+        "transitions": 0,
+        "scripted": 0,
+        "videos": 0,
+        "playingVideos": 0
+      },
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page": {
+          "height": 2506,
+          "screens": 3,
+          "words": 269,
+          "img": 0,
+          "video": 0,
+          "canvas": 0,
+          "svg": 2,
+          "sections": 3,
+          "horizontalOverflow": 0,
+          "overflowCulprits": [],
+          "uiFragments": 1,
+          "uiAbuse": false,
+          "realPictures": 0,
+          "videoCount": 0,
+          "uiPictures": 1,
+          "pictureSamples": [],
+          "blendText": 0,
+          "sideScrollers": 0,
+          "brokenImages": [],
+          "emoji": [],
+          "videosNoPoster": 0
+        },
+        "hero": {
+          "text": "EVERY KIT. A CLEAR ROUTE.",
+          "words": 5,
+          "chars": 25,
+          "lines": 2,
+          "size": 38,
+          "vw": 9.7,
+          "font": "Libre Franklin",
+          "weight": 700,
+          "tracking": -0.045,
+          "leading": 1.02,
+          "upper": true,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "center",
+          "widthRatio": 0.9,
+          "top": 122,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        "h1": {
+          "text": "EVERY KIT. A CLEAR ROUTE.",
+          "words": 5,
+          "lines": 2,
+          "size": 38,
+          "font": "Libre Franklin"
+        },
+        "headings": [
+          {
+            "text": "EVERY KIT. A CLEAR ROUTE.",
+            "words": 5,
+            "chars": 25,
+            "lines": 2,
+            "size": 38,
+            "vw": 9.7,
+            "font": "Libre Franklin",
+            "weight": 700,
+            "tracking": -0.045,
+            "leading": 1.02,
+            "upper": true,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 122,
+            "tag": "h1",
+            "kind": "heading"
+          },
+          {
+            "text": "Stock is finite. So are the routes.",
+            "words": 7,
+            "chars": 35,
+            "lines": 2,
+            "size": 34,
+            "vw": 8.7,
+            "font": "Libre Franklin",
+            "weight": 700,
+            "tracking": -0.04,
+            "leading": 1.06,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 969,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Start with what is available.",
+            "words": 5,
+            "chars": 29,
+            "lines": 1,
+            "size": 22,
+            "vw": 5.6,
+            "font": "Source Serif 4",
+            "weight": 500,
+            "tracking": -0.035,
+            "leading": 1.08,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 1226,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Make the trade-off explicit.",
+            "words": 4,
+            "chars": 28,
+            "lines": 1,
+            "size": 22,
+            "vw": 5.6,
+            "font": "Source Serif 4",
+            "weight": 500,
+            "tracking": -0.035,
+            "leading": 1.08,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 1433,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Take the evidence with you.",
+            "words": 5,
+            "chars": 27,
+            "lines": 1,
+            "size": 22,
+            "vw": 5.6,
+            "font": "Source Serif 4",
+            "weight": 500,
+            "tracking": -0.035,
+            "leading": 1.08,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 1639,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "Make every route count.",
+            "words": 4,
+            "chars": 23,
+            "lines": 2,
+            "size": 34,
+            "vw": 8.7,
+            "font": "Libre Franklin",
+            "weight": 700,
+            "tracking": -0.04,
+            "leading": 1.06,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 1910,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "AidWeave",
+            "words": 1,
+            "chars": 8,
+            "lines": 1,
+            "size": 48,
+            "vw": 12.3,
+            "font": "Libre Franklin",
+            "weight": 700,
+            "tracking": -0.06,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 2298,
+            "tag": "strong",
+            "kind": "heading"
+          }
+        ],
+        "headingSummary": {
+          "count": 7,
+          "maxLines": 2,
+          "over2Lines": 0,
+          "statements": 0,
+          "centered": 0,
+          "medianWords": 5,
+          "mixedFontHeadings": 0
+        },
+        "type": {
+          "families": [
+            {
+              "family": "Source Serif 4",
+              "share": 0.93,
+              "mono": false
+            },
+            {
+              "family": "Libre Franklin",
+              "share": 0.07,
+              "mono": false
+            }
+          ],
+          "familyCount": 2,
+          "sizes": [
+            11,
+            13,
+            14,
+            16,
+            17,
+            18,
+            22,
+            34,
+            38,
+            48
+          ],
+          "sizeCount": 10,
+          "notLoaded": [],
+          "body": {
+            "font": "Source Serif 4",
+            "size": 17,
+            "leading": 1.55,
+            "weight": 400,
+            "tracking": 0,
+            "contrast": 13.4
+          },
+          "measureChars": 39,
+          "max": {
+            "size": 48,
+            "vw": 12.3,
+            "font": "Libre Franklin",
+            "text": "AidWeave"
+          },
+          "monoShare": 0,
+          "monoProseShare": 0,
+          "monoFamilies": [],
+          "monoSamples": [],
+          "microLabels": 0,
+          "microLabelShare": 0,
+          "microSamples": [],
+          "upperShare": 0.02,
+          "centerShare": 0.09,
+          "smallText": 1
+        },
+        "eyebrows": [],
+        "numbered": [],
+        "color": {
+          "bodyBg": "#f1f4f0",
+          "bodyBgHsl": {
+            "h": 105,
+            "s": 0.15,
+            "l": 0.95
+          },
+          "dark": false,
+          "sectionBgs": [
+            {
+              "color": "#dce8df",
+              "top": 452,
+              "hsl": {
+                "h": 135,
+                "s": 0.21,
+                "l": 0.89
+              }
+            },
+            {
+              "color": "#ffffff",
+              "top": 919,
+              "hsl": {
+                "h": 0,
+                "s": 0,
+                "l": 1
+              }
+            }
+          ],
+          "textColors": [
+            {
+              "color": "#182b28",
+              "share": 0.8
+            },
+            {
+              "color": "#e5eee9",
+              "share": 0.07
+            },
+            {
+              "color": "#ffffff",
+              "share": 0.05
+            },
+            {
+              "color": "#166a61",
+              "share": 0.05
+            },
+            {
+              "color": "#52645e",
+              "share": 0.03
+            }
+          ],
+          "button": {
+            "bg": "#182b28",
+            "hsl": {
+              "h": 171,
+              "s": 0.28,
+              "l": 0.13
+            },
+            "fg": "#ffffff"
+          },
+          "lowContrast": []
+        },
+        "buttons": {
+          "count": 4,
+          "inHero": 3,
+          "radius": 2,
+          "height": 44,
+          "withShadow": 0,
+          "withGradient": 0,
+          "mono": 0,
+          "upper": 0,
+          "heroLabels": [
+            "Skip to content",
+            "Explore a supply exercise \u2197",
+            "Block North \u2192 Ridge"
+          ]
+        },
+        "surfaces": {
+          "shadowStatic": 0,
+          "shadowOverlay": 0,
+          "shadowSamples": [],
+          "gradients": 0,
+          "scrims": 0,
+          "gradientSamples": [],
+          "gradientText": 0,
+          "hairlines": 0,
+          "hairlineSamples": [],
+          "outlinedBoxes": 0,
+          "dashed": 0,
+          "blurred": 0,
+          "roundedBoxes": 0,
+          "boxRadius": 0,
+          "squareMedia": 0,
+          "roundedMedia": 0,
+          "mediaRadius": 0,
+          "textShadow": 0,
+          "cardRows": []
+        },
+        "heroMedia": [
+          {
+            "type": "svg",
+            "ratio": 0.24
+          }
+        ],
+        "nav": {
+          "links": 0,
+          "fixed": false,
+          "height": 82,
+          "floatingPill": false,
+          "blur": false
+        },
+        "fontsLoaded": [
+          "source serif 4",
+          "libre franklin"
+        ]
+      },
+      "layout": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "pageH": 2506,
+        "margins": {
+          "left": 20,
+          "right": 20
+        },
+        "sections": [
+          {
+            "sel": "section.atlas-hero",
+            "tag": "section",
+            "top": 82,
+            "height": 837,
+            "words": 53,
+            "media": 1,
+            "middle": 0,
+            "heading": {
+              "text": "Every kit.",
+              "size": 38,
+              "tag": "h1"
+            },
+            "left": 20,
+            "right": 24,
+            "textLeft": 20,
+            "textRight": 29,
+            "fullBleed": false,
+            "footer": false,
+            "hero": true,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "section#method.allocation-method",
+            "tag": "section",
+            "top": 919,
+            "height": 941,
+            "words": 104,
+            "media": 0,
+            "middle": 0,
+            "heading": {
+              "text": "Stock is finite.",
+              "size": 34,
+              "tag": "h2"
+            },
+            "left": 20,
+            "right": 31,
+            "textLeft": 20,
+            "textRight": 31,
+            "fullBleed": false,
+            "footer": false,
+            "hero": false,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "section.exercise-close",
+            "tag": "section",
+            "top": 1860,
+            "height": 396,
+            "words": 28,
+            "media": 0,
+            "middle": 0,
+            "heading": {
+              "text": "Make every",
+              "size": 34,
+              "tag": "h2"
+            },
+            "left": 20,
+            "right": 26,
+            "textLeft": 20,
+            "textRight": 26,
+            "fullBleed": false,
+            "footer": false,
+            "hero": false,
+            "continues": true,
+            "pinned": false
+          },
+          {
+            "sel": "footer.public-footer",
+            "tag": "footer",
+            "top": 2256,
+            "height": 250,
+            "words": 17,
+            "media": 0,
+            "middle": 0,
+            "heading": {
+              "text": "AidWeave",
+              "size": 48,
+              "tag": "strong"
+            },
+            "left": 20,
+            "right": 20,
+            "textLeft": 20,
+            "textRight": 20,
+            "fullBleed": false,
+            "footer": true,
+            "hero": false,
+            "continues": false,
+            "pinned": false
+          }
+        ],
+        "gaps": [],
+        "h1s": [
+          {
+            "text": "EVERY KIT. A CLEAR ROUTE.",
+            "size": 38,
+            "top": 122,
+            "firstScreen": true
+          }
+        ],
+        "edgeText": [],
+        "edges": [
+          {
+            "x": 20,
+            "n": 15
+          }
+        ],
+        "leftBlocks": 15,
+        "bodySize": 17,
+        "stage": false,
+        "explains": false,
+        "slivers": [],
+        "voidShare": 0,
+        "voidBox": null
+      },
+      "app": null,
+      "consoleErrors": []
+    }
+  ],
+  "findings": [
+    {
+      "level": "WARN",
+      "id": "size-count",
+      "width": 1440,
+      "message": "12 different font sizes (13, 14, 15, 16, 17, 18, 19, 23, 24, 62, 69, 130).",
+      "fix": "A page needs about five: display, heading, lead, body, small.",
+      "alsoAt": [
+        768,
+        390
+      ]
+    },
+    {
+      "level": "WARN",
+      "id": "no-footage",
+      "width": 1440,
+      "message": "No video anywhere on the page.",
+      "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+    },
+    {
+      "level": "WARN",
+      "id": "still-page",
+      "width": 1440,
+      "message": "Little motion: 14 element(s) moved while the page loaded and scrolled.",
+      "fix": "Give every section an entrance for its parts (not one fade of the whole block) and add one moving picture: a looping clip or a slow move on a photograph."
+    },
+    {
+      "level": "WARN",
+      "id": "small-text",
+      "width": 390,
+      "message": "1 text block(s) under 13px.",
+      "fix": "Nothing meant to be read goes below 13px."
+    }
+  ],
+  "images": [
+    {
+      "viewport": "desktop",
+      "width": 1440,
+      "fold": "./desktop-fold.jpg",
+      "pages": [
+        "./desktop-page-01.jpg"
+      ],
+      "film": []
+    },
+    {
+      "viewport": "tablet",
+      "width": 768,
+      "fold": "./tablet-fold.jpg",
+      "pages": [
+        "./tablet-page-01.jpg"
+      ],
+      "film": []
+    },
+    {
+      "viewport": "mobile",
+      "width": 390,
+      "fold": "./mobile-fold.jpg",
+      "pages": [
+        "./mobile-page-01.jpg"
+      ],
+      "film": []
+    }
+  ]
+}

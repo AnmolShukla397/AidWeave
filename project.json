@@ -1,0 +1,7 @@
+{
+  "id": "aidweave",
+  "name": "AidWeave",
+  "color": "#166a61",
+  "description": "Capacity-constrained supply allocation for preparedness exercises.",
+  "port": 9601
+}
